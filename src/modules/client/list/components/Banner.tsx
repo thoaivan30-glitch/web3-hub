@@ -54,21 +54,20 @@ const Banner = () => {
         variants={containerVariants}
         className="relative z-10 w-full flex items-center justify-center text-center px-2 sm:px-4 md:px-8"
       >
-        <div className="flex flex-col items-center gap-2">
+        <div className="flex flex-col items-center gap-3 sm:gap-4">
           <motion.h1
             variants={fadeInUp}
-            className="text-white text-[1.5rem] xs:text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold px-3 py-2 sm:py-3 md:py-4 rounded bg-black/40 inline-block max-w-full"
+            className="text-white text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold px-6 py-3 sm:px-12 sm:py-4 md:px-[250px] md:py-5 rounded bg-black/40 inline-block max-w-full"
             style={{
               wordBreak: "break-word",
               lineHeight: "1.2",
-              padding: "20px 250px 20px 250px",
             }}
           >
             List
           </motion.h1>
           <motion.p
             variants={fadeInUp}
-            className="text-white text-sm sm:text-base font-poppins md:text-lg lg:text-xl px-4 py-2"
+            className="text-white text-xs xs:text-sm sm:text-base font-poppins md:text-lg lg:text-xl px-4 py-2 max-w-[90%] sm:max-w-full text-center"
           >
             List of transactions, list of digital assets (NFTs)
           </motion.p>

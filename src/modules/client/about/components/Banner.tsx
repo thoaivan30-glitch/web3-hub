@@ -31,7 +31,7 @@ const Banner = () => {
   return (
     <section
       key={pathname}
-      className="relative w-full h-[240px] sm:h-[320px] md:h-[420px] lg:h-[520px] xl:h-[580px] overflow-hidden flex items-center"
+      className="relative w-screen h-[240px] sm:h-[320px] md:h-[420px] lg:h-[520px] xl:h-[580px] overflow-hidden flex items-center"
       style={{ minHeight: 160 }}
     >
       {/* Background Image */}

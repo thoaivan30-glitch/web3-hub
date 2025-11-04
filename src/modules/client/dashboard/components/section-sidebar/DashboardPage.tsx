@@ -40,29 +40,29 @@ const DashboardPage = () => {
       id: 1,
       name: 'Crypto Warriors',
       description: 'Epic Play-to-Earn',
-      icon: 'lucide:rocket',
-      color: 'bg-gradient-to-br from-[#3B82F6] to-[#A855F7]'
+      icon: 'mdi:progress-question',
+      color: 'bg-gradient-to-br from-[#EF4444] to-[#F97316]'
     },
     {
       id: 2,
       name: 'Meta Racing',
       description: 'Reality x VR Cars',
-      icon: 'lucide:car',
-      color: 'bg-gradient-to-br from-blue-500 to-cyan-500'
+      icon: 'material-symbols:directions-car',
+      color: 'bg-gradient-to-br from-[#3B82F6] to-[#06B6D4]'
     },
     {
       id: 3,
       name: 'Farm Universe',
       description: 'Simulation x DeFi',
-      icon: 'lucide:plane',
-      color: 'bg-gradient-to-br from-green-500 to-emerald-500'
+      icon: 'fa7-solid:sprout',
+      color: 'bg-gradient-to-br from-[#22C55E] to-[#10B981]'
     },
     {
       id: 4,
       name: 'Galaxy Quest',
       description: 'Adventure x Metaverse',
-      icon: 'lucide:sparkles',
-      color: 'bg-gradient-to-br from-purple-500 to-pink-500'
+      icon: 'ic:round-star',
+      color: 'bg-gradient-to-br from-[#A855F7] to-[#8B5CF6]'
     }
   ];
 
@@ -125,7 +125,7 @@ const DashboardPage = () => {
       <div className="max-w-7xl mx-auto space-y-8">
 
         {/* Latest Dapps Section */}
-        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
+        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-2">
               <IconifyIcon icon="fa7-solid:rocket" className="w-6 h-6 text-cyan-400" />
@@ -162,7 +162,7 @@ const DashboardPage = () => {
         </section>
 
         {/* Latest Games Section */}
-        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
+        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-2">
               <IconifyIcon icon="lucide:gamepad-2" className="w-6 h-6 text-cyan-400" />
@@ -183,12 +183,12 @@ const DashboardPage = () => {
                 <div className={`${game.color} h-24 flex items-center justify-center rounded-lg mx-4 mt-3 mb-0`}>
                   <div className="relative">
                     {/* Dashed circle border around icon */}
-                    <div className="w-6 h-8 flex items-center justify-center">
+                    <div className="w-8 h-8 flex items-center justify-center">
                       <IconifyIcon icon={game.icon} className="w-8 h-8 text-white" />
                     </div>
                   </div>
                 </div>
-                
+
                 {/* Info Section */}
                 <div className="bg-[#23305C] p-5 pt-3">
                   <h3 className="font-semibold text-white text-sm mb-1">{game.name}</h3>
@@ -200,10 +200,10 @@ const DashboardPage = () => {
         </section>
 
         {/* Latest Jobs Section */}
-        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
+        <section className="bg-[#0B0E2E]/40 backdrop-blur-md rounded-xl p-6 border border-white/10 shadow-[0_0_30px_rgba(0,0,0,0.3)]">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-2">
-              <IconifyIcon icon="lucide:briefcase" className="w-6 h-6 text-cyan-400" />
+              <IconifyIcon icon="gridicons:briefcase" className="w-6 h-6 text-cyan-400" />
               <h2 className="text-2xl font-bold">Latest Jobs</h2>
             </div>
             <button className="text-cyan-400 hover:text-cyan-300 text-sm font-medium">
@@ -215,7 +215,7 @@ const DashboardPage = () => {
             {jobs.map((job) => (
               <div
                 key={job.id}
-                className="bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700/50 hover:border-cyan-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20"
+                className="bg-[#23305C] to-gray-900/50 backdrop-blur-sm rounded-lg p-6 border border-gray-700/50 hover:border-cyan-500/50 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/20"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-4">
